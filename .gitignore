@@ -1,0 +1,26 @@
+__pycache__/\n*.py[cod]\n.venv/\nvenv/\n.env\n.ipynb_checkpoints/\n.streamlit/secrets.toml\n.DS_Store\n
+
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
